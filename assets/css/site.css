@@ -480,3 +480,5 @@ html[dir="rtl"] .id-alt{text-align:right}
 .affil-line{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:22px 0}
 .affil-line p{text-align:center;font-size:15px;line-height:1.7;color:var(--muted)}
 .affil-line .affil-k{color:var(--ink);font-weight:600}
+.sec-head p.method{margin-top:20px;font-family:var(--serif);font-size:clamp(20px,1.9vw,24px);line-height:1.5;color:var(--ink)}
+html[lang="fa"] .sec-head p.method{font-family:var(--fa);font-size:clamp(17px,1.6vw,20px);line-height:1.9}
