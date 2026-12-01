@@ -489,3 +489,5 @@ html[lang="fa"] .sec-head p.method{font-family:var(--fa);font-size:clamp(17px,1.
 html[lang="fa"] .obl-text p{line-height:2.05}
 .obl-text p{hyphens:manual;-webkit-hyphens:manual}
 .obl-text p.obl-more{margin-top:18px;text-align:start}
+.pub .pub-frame{font-size:15px;color:var(--muted);margin-top:10px;max-width:72ch}
+.pub .pub-frame .arrow-link{margin-inline-start:6px;white-space:nowrap}
